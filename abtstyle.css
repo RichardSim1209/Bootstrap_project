@@ -1,0 +1,172 @@
+.headerContainer {
+  width: 100vw;
+  /* border: 2px solid red; */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 12vh;
+  /* padding-left: 30px; */
+  background-color: #333;
+  color: white;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(163, 163, 179);
+}
+
+.logo {
+  width: 30%;
+  /* border: 1px solid blue; */
+}
+
+.navContainer {
+  width: 55%;
+}
+
+.navContainer ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hamburgerContainer {
+  display: none;
+}
+
+.sectionContainer {
+  width: 100vw;
+  height: 80vh;
+  /* border: 1px solid green; */
+}
+
+.container {
+  /* border: 2px solid red; */
+  /* width: 100vw; */
+  /* height: 100vh; */
+  /* padding: 50px; */
+  background-color: #fff5ee;
+  /* display: flex;
+  flex-direction: column; */
+}
+
+.divOne {
+  /* border: 2px solid green; */
+  width: 50vw;
+  /* height: 60vh; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  padding-top: 30px;
+  padding-left: 50px;
+  padding-bottom: 20px;
+  padding-right: 50px;
+  font-size: 20px;
+  position: relative;
+  left: 160px;
+}
+
+.mission {
+  /* border: 2px solid deepskyblue; */
+}
+.bout {
+  /* border: 2px solid blue; */
+  /* padding: 30px; */
+}
+
+.read {
+  border: 2px solid blue;
+  border-radius: 8px;
+  width: 90px;
+  height: 40px;
+  background: rgb(39, 100, 241);
+  color: white;
+  /* position: relative;
+  left: 50px; */
+  /* margin-left: 100px; */
+}
+
+.mayor {
+  /* border: 2px solid blue; */
+  height: 80vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+  background-color: azure;
+  padding: 20px;
+  
+}
+
+.vee {
+  /* border: 2px solid red; */
+  width: auto;
+  border-radius: 6px;
+  /* margin-top: 40px; */
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #434141;
+  color: rgba(205, 209, 214, 0.653);
+  margin-left: 50px;
+  
+}
+
+.sit{
+  border: 2px solid red;
+  /* height: fit-content; */
+  /* padding: 20px; */
+}
+
+.zanku {
+  /* border: 2px solid black; */
+  width: 60vw;
+  height: 250px;
+  padding-bottom: 20px;
+}
+
+.founding {
+  /* border: 2px solid black; */
+}
+
+.lore {
+  /* border: 2px solid red; */
+  padding: 70px;
+  width: 42vw;
+  font-size: 18px;
+}
+
+.ynw {
+  border: 2px solid black;
+}
+
+.ex {
+  border: 2px solid slateblue;
+}
+
+.growth {
+  border: i2px solid red;
+}
+
+
+.von{
+  border: 2px solid dodgerblue;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.bey{
+  border: 2px solid green;
+  width: 45%;
+  margin-right: 70px;
+  font-size: 18px;
+  padding-left: 30px;
+  /* color: lightgray;
+  background-color: ghostwhite; */
+}
