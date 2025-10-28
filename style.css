@@ -66,20 +66,23 @@ header{
   /* height: 70%; */
   width: 100%;
   background-color: #333;
-  padding: 100px 0;
+  padding: 100px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  color:white ;
 }
 
 .headingContainer{
   /* border: 2px solid red; */
-  width: 50%;
+  width: 100%;
 }
 
 .btnContainer{
   /* border: 2px solid green; */
   width: 70%;
+  margin-top: 20px;
+  margin-left: 20px;
 }
 
 .startBtn{
@@ -140,4 +143,27 @@ header{
   text-align: center;
  padding: 80px;
  color: wheat;
+}
+
+.quick-design{
+  /* border: 2px solid red; */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.subway{
+  border: 2px solid blue;
+  display: flex;
+  flex-direction: row;
+}
+
+.featured1{
+  border: 2px solid blue;
+}
+
+.icon{
+  border: 2px solid red;
 }
